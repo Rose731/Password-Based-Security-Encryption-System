@@ -1,1 +1,15 @@
- 
+# Ignore compiled Java files
+*.class
+
+# Ignore build folders
+target/
+build/
+out/
+
+# Ignore IDE files
+.idea/
+*.iml
+.vscode/
+
+# Ignore logs
+*.log 
